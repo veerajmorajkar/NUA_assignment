@@ -1,0 +1,44 @@
+@use '@/styles/tokens' as *;
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: $space-2;
+  font-family: $font-body; font-size: $text-sm; font-weight: 600; letter-spacing: 0.02em;
+  border-radius: $radius-md; border: 2px solid transparent;
+  padding: $space-3 $space-6; position: relative; white-space: nowrap;
+  transition: background $transition-base, color $transition-base, border-color $transition-base, box-shadow $transition-base, transform $transition-fast;
+
+  &:disabled { opacity: 0.45; cursor: not-allowed; pointer-events: none; }
+  &:active:not(:disabled) { transform: translateY(1px); }
+}
+
+.primary {
+  background: $color-primary; color: $color-text-inverse; border-color: $color-primary;
+  &:hover:not(:disabled) { background: $color-primary-hover; border-color: $color-primary-hover; box-shadow: 0 4px 16px rgba(44,74,46,0.28); }
+}
+
+.secondary {
+  background: transparent; color: $color-primary; border-color: $color-primary;
+  &:hover:not(:disabled) { background: $color-primary-light; }
+}
+
+.ghost {
+  background: transparent; color: $color-text-muted; border-color: transparent;
+  &:hover:not(:disabled) { color: $color-text; background: $color-surface-2; }
+}
+
+.sm { padding: $space-2 $space-4; font-size: $text-xs; }
+.lg { padding: $space-4 $space-8; font-size: $text-base; letter-spacing: 0.04em; }
+
+.fullWidth { width: 100%; }
+
+.loading { pointer-events: none; }
+
+.spinner {
+  display: block; width: 1em; height: 1em;
+  border: 2px solid currentColor; border-top-color: transparent;
+  border-radius: $radius-full; animation: spin 0.7s linear infinite; position: absolute;
+}
+
+.hiddenLabel { opacity: 0; }
+
+@keyframes spin { to { transform: rotate(360deg); } }

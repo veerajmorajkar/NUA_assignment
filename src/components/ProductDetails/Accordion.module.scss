@@ -1,0 +1,19 @@
+@use '@/styles/tokens' as *;
+
+.accordion { border-top: 1px solid $color-border; }
+
+.item { border-bottom: 1px solid $color-border; }
+
+.trigger {
+  display: flex; justify-content: space-between; align-items: center; width: 100%;
+  padding: $space-5 0; font-family: $font-display; font-size: $text-lg; font-weight: 600;
+  color: $color-text; text-align: left; transition: color $transition-base;
+
+  &:hover { color: $color-primary; }
+}
+
+.chevron { flex-shrink: 0; transition: transform $transition-base; color: $color-text-muted; .itemOpen & { transform: rotate(180deg); color: $color-primary; } }
+
+.panel { overflow: hidden; &[hidden] { display: none; } }
+
+.panelInner { padding-bottom: $space-6; color: $color-text-muted; font-size: $text-base; line-height: 1.7; }

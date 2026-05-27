@@ -1,0 +1,35 @@
+@use '@/styles/tokens' as *;
+
+.panel { display: flex; flex-direction: column; gap: $space-5; }
+
+.header { display: flex; flex-direction: column; gap: $space-2; }
+
+.brand { font-size: $text-xs; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: $color-text-muted; }
+
+.title { font-family: $font-display; font-size: $text-xl; font-weight: 700; color: $color-text; line-height: 1.1; letter-spacing: -0.01em; }
+
+.rating { display: flex; align-items: center; gap: $space-2; }
+
+.stars { display: flex; gap: 2px; color: $color-low-stock; }
+
+.ratingCount { font-size: $text-xs; color: $color-text-muted; }
+
+.priceRow { display: flex; align-items: center; gap: $space-3; flex-wrap: wrap; }
+
+.price { font-family: $font-display; font-size: $text-xl; font-weight: 700; color: $color-text; letter-spacing: -0.01em; }
+
+.originalPrice { font-size: $text-base; color: $color-text-faint; text-decoration: line-through; }
+
+.saleBadge { font-size: $text-xs; font-weight: 700; letter-spacing: 0.06em; color: $color-sale; background: $color-sale-light; border-radius: $radius-sm; padding: 2px $space-2; }
+
+.divider { height: 1px; background: $color-divider; }
+
+.qtyRow { display: flex; align-items: center; gap: $space-4; }
+
+.qtyLabel { font-size: $text-sm; color: $color-text-muted; font-weight: 500; min-width: 28px; }
+
+.soldOutBtn { background: $color-surface-offset !important; border-color: $color-border !important; color: $color-text-muted !important; cursor: not-allowed; }
+
+.addError { font-size: $text-sm; color: $color-error; font-weight: 500; }
+
+.delivery { font-size: $text-sm; color: $color-text-muted; display: flex; align-items: center; gap: $space-2; }

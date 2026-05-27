@@ -1,0 +1,17 @@
+@use '@/styles/tokens' as *;
+
+.wrapper { display: flex; align-items: center; gap: $space-2; }
+
+.btn {
+  width: 36px; height: 36px; border-radius: $radius-md; border: 1.5px solid $color-border;
+  background: $color-surface; font-size: $text-lg; line-height: 1; color: $color-text;
+  display: flex; align-items: center; justify-content: center;
+  transition: border-color $transition-base, background $transition-base;
+
+  &:hover:not(:disabled) { border-color: $color-primary; background: $color-primary-light; }
+  &:disabled { opacity: 0.35; cursor: not-allowed; }
+}
+
+.value { min-width: 28px; text-align: center; font-size: $text-base; font-weight: 600; }
+
+.cap { font-size: $text-xs; color: $color-text-faint; }

@@ -1,0 +1,31 @@
+@use '@/styles/tokens' as *;
+
+.section { margin-top: $space-12; }
+
+.specsTable {
+  width: 100%; font-size: $text-sm;
+
+  tr { border-bottom: 1px solid $color-divider; &:last-child { border-bottom: none; } }
+
+  th { text-align: left; padding: $space-3 $space-4 $space-3 0; font-weight: 600; color: $color-text; width: 40%; vertical-align: top; }
+
+  td { padding: $space-3 0; color: $color-text-muted; }
+}
+
+.reviews { display: flex; flex-direction: column; gap: $space-5; }
+
+.reviewCard { background: $color-surface-2; border-radius: $radius-lg; padding: $space-5; display: flex; flex-direction: column; gap: $space-3; }
+
+.reviewHeader { display: flex; justify-content: space-between; align-items: flex-start; }
+
+.reviewAuthor { font-size: $text-sm; font-weight: 600; color: $color-text; }
+
+.reviewDate { font-size: $text-xs; color: $color-text-faint; }
+
+.reviewStars { display: flex; gap: 2px; color: $color-low-stock; flex-shrink: 0; }
+
+.reviewTitle { font-size: $text-sm; font-weight: 600; color: $color-text; }
+
+.reviewBody { font-size: $text-sm; color: $color-text-muted; line-height: 1.65; max-width: 65ch; }
+
+.verifiedBadge { font-size: $text-xs; color: $color-success; font-weight: 500; }

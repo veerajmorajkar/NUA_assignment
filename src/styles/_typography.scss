@@ -1,0 +1,16 @@
+@use 'tokens' as *;
+
+.display-heading { font-family: $font-display; font-weight: 700; letter-spacing: -0.01em; }
+
+.text-muted { color: $color-text-muted; }
+
+.text-faint { color: $color-text-faint; }
+
+.text-xs    { font-size: $text-xs; }
+
+.text-sm    { font-size: $text-sm; }
+
+.label-upper {
+  font-size: $text-xs; font-weight: 600;
+  letter-spacing: 0.08em; text-transform: uppercase; color: $color-text-muted;
+}
